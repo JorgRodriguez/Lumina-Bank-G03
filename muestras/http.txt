@@ -1,0 +1,7 @@
+2026-12-28T04:19:18Z UTC | HTTP 404 0.040433 | segundos cliente | sin-token.txt
+2026-12-28T04:28:25Z UTC | HTTP 403 0.140295 | segundos cliente | sin-token.txt
+2026-12-28T04:28:26Z UTC | HTTP 200 0.089632 | segundos cliente | salud.json
+2026-12-28T04:28:27Z UTC | HTTP 400 0.082922 | segundos cliente | fecha-invalida.json
+2026-12-28T04:35:48Z UTC | HTTP 200 3.805622 | segundos cliente | lote.json
+2026-12-28T04:43:45Z UTC | HTTP 200 1.915776 | segundos cliente | stream-E2-20261228T044116-bc5620-1.json
+2026-12-28T04:44:17Z UTC | HTTP 200 1.249414 | segundos cliente | stream-E2-20261228T044116-bc5620-1.json

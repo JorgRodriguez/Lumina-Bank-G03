@@ -1,0 +1,6 @@
+{"caso": "valido_alto", "event_id": "E2-20261228T044116-bc5620-01", "message_ids": ["mensaje-1"]}
+{"caso": "duplicado", "event_id": "E2-20261228T044116-bc5620-01", "message_ids": ["mensaje-2"]}
+{"caso": "valido_bajo", "event_id": "E2-20261228T044116-bc5620-02", "message_ids": ["mensaje-3"]}
+{"caso": "conflicto_a", "event_id": "E2-20261228T044116-bc5620-03", "message_ids": ["mensaje-4"]}
+{"caso": "conflicto_b", "event_id": "E2-20261228T044116-bc5620-03", "message_ids": ["mensaje-5"]}
+{"caso": "invalido", "event_id": "E2-20261228T044116-bc5620-04", "message_ids": ["mensaje-6"]}
